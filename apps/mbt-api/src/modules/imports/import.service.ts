@@ -31,6 +31,7 @@ export async function importService(
 	);
 }
 
+/** Devuelve las coincidencias de código y tipo que la pantalla marca antes de importar. */
 export async function findExistingImports(services: ImportIdentity[]) {
 	const codes = [...new Set(services.map(({ code }) => code))];
 	const requested = new Set(services.map(importKey));

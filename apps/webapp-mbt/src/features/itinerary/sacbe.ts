@@ -34,6 +34,7 @@ function pickupAt(value: string, date: string) {
 	return `${date}T${String(hour).padStart(2, "0")}:${match[2]}:00-04:00`;
 }
 
+/** Lee la hoja DDMMYY del día seleccionado, con los encabezados en la segunda fila. */
 export async function parseSacbeFile(
 	file: File,
 	date: string,

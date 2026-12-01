@@ -8,7 +8,6 @@ export type NotificationStore = {
 	dismissNotification: (id: string) => void;
 };
 
-// use { addNotification } for adding a nofitication to the state
 export const useNotifications = create<NotificationStore>((set) => ({
 	notifications: [],
 	addNotification: (notification) => {

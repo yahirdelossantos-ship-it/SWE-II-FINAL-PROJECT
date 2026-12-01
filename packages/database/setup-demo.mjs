@@ -8,6 +8,7 @@ try {
 	process.exit(1);
 }
 
+// Limita las migraciones y la carga de datos ficticios a la base académica local.
 const localHosts = ["localhost", "127.0.0.1", "[::1]"];
 if (
 	!["postgres:", "postgresql:"].includes(databaseUrl.protocol) ||

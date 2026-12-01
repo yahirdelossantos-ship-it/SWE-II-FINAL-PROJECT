@@ -58,7 +58,7 @@ export type ItineraryService = {
 	note: string;
 };
 
-/** Get a catalog of all DB-dependant fields  **/
+/** Carga los catálogos del formulario, incluido el listado de aeropuertos. */
 export function useCreationOptions() {
 	return useQuery({
 		queryKey: ["creation-options"],
@@ -160,6 +160,7 @@ export function useDeleteService(date: string) {
 	});
 }
 
+/** Marca coincidencias con la base de datos y dentro del mismo archivo, por código y tipo. */
 export async function markExistingImportRows(rows: ImportRow[]) {
 	const result = await appApi<{
 		existingServices: Array<{
@@ -194,6 +195,7 @@ export async function markExistingImportRows(rows: ImportRow[]) {
 	});
 }
 
+/** Envía cada fila válida por separado y resume los registros, omisiones y errores. */
 export function useSaveImport(date: string) {
 	const client = useQueryClient();
 	return useMutation({

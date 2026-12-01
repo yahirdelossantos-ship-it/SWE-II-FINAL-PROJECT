@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="630" viewBox="0 0 1220 630" role="img" aria-labelledby="titulo descripcion">
+	<title id="titulo">Anexo A.5. Diagrama de componentes</title>
+	<desc id="descripcion">La API Express monta cinco módulos. Importación reutiliza la creación de traslados e Itinerarios comparte la selección de datos de Traslados. Los repositorios de cada módulo usan el cliente Prisma compartido.</desc>
+	<defs>
+		<marker id="flecha" markerWidth="10" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+			<path d="M0 0L9 4.5L0 9Z" fill="#334155"/>
+		</marker>
+	</defs>
+	<rect width="1220" height="630" fill="#fff"/>
+	<text x="34" y="42" fill="#0f172a" font-family="Arial, sans-serif" font-size="25" text-anchor="start" font-weight="bold">Módulos de la API Express</text>
+	<rect x="477" y="70" width="266" height="85" rx="8" fill="#eff6ff" stroke="#334155" stroke-width="1.6"/>
+	<text x="610.0" y="103" fill="#0f172a" font-family="Arial, sans-serif" font-size="19" text-anchor="middle" font-weight="bold">Router de la API</text>
+	<text x="610.0" y="131" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">/api/v2</text>
+	<polyline points="133,182 1087,182" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+	<polyline points="610,155 610,182" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+	<polyline points="133,182 133,218" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)"/>
+	<rect x="35" y="218" width="196" height="110" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.6"/>
+	<text x="133.0" y="251" fill="#0f172a" font-family="Arial, sans-serif" font-size="19" text-anchor="middle" font-weight="bold">Autenticación</text>
+	<text x="133.0" y="279" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">/auth</text>
+	<text x="133.0" y="301" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Acceso y preferencias</text>
+	<polyline points="372,182 372,218" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)"/>
+	<rect x="274" y="218" width="196" height="110" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.6"/>
+	<text x="372.0" y="251" fill="#0f172a" font-family="Arial, sans-serif" font-size="19" text-anchor="middle" font-weight="bold">Itinerarios</text>
+	<text x="372.0" y="279" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">/itineraries</text>
+	<text x="372.0" y="301" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Consulta por fecha</text>
+	<polyline points="610,182 610,218" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)"/>
+	<rect x="512" y="218" width="196" height="110" rx="8" fill="#eff6ff" stroke="#334155" stroke-width="1.6"/>
+	<text x="610.0" y="251" fill="#0f172a" font-family="Arial, sans-serif" font-size="19" text-anchor="middle" font-weight="bold">Traslados</text>
+	<text x="610.0" y="279" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">/services</text>
+	<text x="610.0" y="301" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Crear, editar y eliminar</text>
+	<polyline points="848,182 848,218" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)"/>
+	<rect x="750" y="218" width="196" height="110" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.6"/>
+	<text x="848.0" y="251" fill="#0f172a" font-family="Arial, sans-serif" font-size="19" text-anchor="middle" font-weight="bold">Importación</text>
+	<text x="848.0" y="279" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">/imports</text>
+	<text x="848.0" y="301" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Validación de filas de Sacbé</text>
+	<polyline points="1087,182 1087,218" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)"/>
+	<rect x="989" y="218" width="196" height="110" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.6"/>
+	<text x="1087.0" y="251" fill="#0f172a" font-family="Arial, sans-serif" font-size="19" text-anchor="middle" font-weight="bold">Catálogos</text>
+	<text x="1087.0" y="279" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">/catalog</text>
+	<text x="1087.0" y="301" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Aliados, lugares y vehículos</text>
+	<polyline points="470,272 512,272" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)" stroke-dasharray="6 5"/>
+	<polyline points="750,272 708,272" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)" stroke-dasharray="6 5"/>
+	<polyline points="133,328 133,397" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+	<polyline points="372,328 372,397" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+	<polyline points="610,328 610,397" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+	<polyline points="848,328 848,397" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+	<polyline points="1087,328 1087,397" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+	<polyline points="133,397 1087,397" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+	<polyline points="610,397 610,434" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)"/>
+	<rect x="477" y="434" width="266" height="92" rx="8" fill="#eff6ff" stroke="#334155" stroke-width="1.6"/>
+	<text x="610.0" y="467" fill="#0f172a" font-family="Arial, sans-serif" font-size="19" text-anchor="middle" font-weight="bold">Cliente Prisma</text>
+	<text x="610.0" y="495" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Acceso a PostgreSQL</text>
+	<polyline points="34,549 1186,549" fill="none" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+	<polyline points="34,572 64,572" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)" stroke-dasharray="6 5"/>
+	<text x="76" y="577" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="start">Itinerarios reutiliza la selección de datos de Traslados.</text>
+	<text x="76" y="601" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="start">Importación reutiliza el registro de traslados después de preparar la fila de Sacbé.</text>
+</svg>

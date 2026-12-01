@@ -4,6 +4,7 @@ import { NextResponse } from "next/server";
 import { apiRequest } from "@/lib/api/server";
 import { SESSION_COOKIE } from "@/lib/session";
 
+/** Lee la cookie en el servidor de Next.js y reenvía el token a Express como Bearer. */
 async function forward(
 	request: Request,
 	context: { params: Promise<{ path: string[] }> },

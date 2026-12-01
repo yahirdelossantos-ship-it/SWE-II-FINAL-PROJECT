@@ -97,7 +97,7 @@ body {
 	color-scheme: dark;
 }
 
-/** I don't want no scrollbars here **/
+/* Oculta las barras de desplazamiento. */
 * {
 	scrollbar-width: "none";
 	-ms-overflow-style: none;

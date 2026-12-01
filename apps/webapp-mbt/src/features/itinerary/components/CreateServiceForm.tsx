@@ -123,7 +123,7 @@ export function CreateServiceForm({ date }: { date: string }) {
 		});
 	}
 
-	// oh my glorious properly validated function
+	// Comprueba la fecha y los catálogos antes de aplicar al formulario los datos extraídos.
 	function parseMessage() {
 		if (!options.data) {
 			setParsingErrors([

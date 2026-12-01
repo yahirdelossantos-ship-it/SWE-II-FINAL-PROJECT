@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="386" viewBox="0 0 1160 386" role="img" aria-labelledby="titulo descripcion">
+	<title id="titulo">Anexo A.4. Diagrama de arquitectura</title>
+	<desc id="descripcion">Arquitectura cliente-servidor. El navegador se comunica con Next.js, que reenvía las solicitudes mediante HTTP a la API Express. La API usa Prisma como acceso a PostgreSQL.</desc>
+	<defs>
+		<marker id="flecha" markerWidth="10" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+			<path d="M0 0L9 4.5L0 9Z" fill="#334155"/>
+		</marker>
+	</defs>
+	<rect width="1160" height="386" fill="#fff"/>
+	<text x="35" y="42" fill="#0f172a" font-family="Arial, sans-serif" font-size="25" text-anchor="start" font-weight="bold">Arquitectura cliente-servidor</text>
+	<rect x="35" y="116" width="216" height="139" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.6"/>
+	<text x="143.0" y="149" fill="#0f172a" font-family="Arial, sans-serif" font-size="19" text-anchor="middle" font-weight="bold">Navegador</text>
+	<text x="143.0" y="177" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Interfaz de operaciones</text>
+	<text x="143.0" y="199" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Registro, consulta y edición</text>
+	<rect x="317" y="116" width="216" height="139" rx="8" fill="#eff6ff" stroke="#334155" stroke-width="1.6"/>
+	<text x="425.0" y="149" fill="#0f172a" font-family="Arial, sans-serif" font-size="19" text-anchor="middle" font-weight="bold">Next.js</text>
+	<text x="425.0" y="177" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Aplicación web</text>
+	<text x="425.0" y="199" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Sesión y proxy de API</text>
+	<text x="425.0" y="221" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">webapp-mbt</text>
+	<rect x="599" y="116" width="234" height="139" rx="8" fill="#eff6ff" stroke="#334155" stroke-width="1.6"/>
+	<text x="716.0" y="149" fill="#0f172a" font-family="Arial, sans-serif" font-size="19" text-anchor="middle" font-weight="bold">Express</text>
+	<text x="716.0" y="177" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">API REST /api/v2</text>
+	<text x="716.0" y="199" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Autenticación y reglas</text>
+	<text x="716.0" y="221" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Repositorios con Prisma</text>
+	<rect x="899" y="116" width="226" height="139" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.6"/>
+	<text x="1012.0" y="149" fill="#0f172a" font-family="Arial, sans-serif" font-size="19" text-anchor="middle" font-weight="bold">PostgreSQL</text>
+	<text x="1012.0" y="177" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Base relacional</text>
+	<text x="1012.0" y="199" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Itinerarios y traslados</text>
+	<text x="1012.0" y="221" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Empleados y catálogos</text>
+	<polyline points="251,183 317,183" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)"/>
+	<text x="284.0" y="174" fill="#334155" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">HTTP(S)</text>
+	<polyline points="533,183 599,183" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)"/>
+	<text x="566.0" y="174" fill="#334155" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">HTTP</text>
+	<polyline points="833,183 899,183" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)"/>
+	<text x="866.0" y="174" fill="#334155" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">SQL</text>
+	<polyline points="35,288 1125,288" fill="none" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+	<text x="35" y="325" fill="#0f172a" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold">Sesión</text>
+	<text x="35" y="349" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="start">El navegador envía la cookie HttpOnly a Next.js.</text>
+	<text x="400" y="325" fill="#0f172a" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold">API interna</text>
+	<text x="400" y="349" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="start">Next.js presenta el token Bearer a Express.</text>
+	<text x="770" y="325" fill="#0f172a" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold">Persistencia</text>
+	<text x="770" y="349" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="start">Los repositorios usan Prisma para leer y escribir.</text>
+</svg>

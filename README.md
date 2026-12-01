@@ -28,4 +28,8 @@ Usa `pnpm demo:sacbe` para generar `sacbe-demo.xlsx` en la raíz. Cárgalo desde
 ## Documentación
 
 - [Reglas de operación](docs/MBT.md)
-- [Diagrama de casos de uso](docs/entrega/anexo-a1-casos-de-uso.svg)
+- [Anexo A.1. Casos de uso](docs/entrega/anexo-a1-casos-de-uso.svg)
+- [Anexo A.2. Clases](docs/entrega/anexo-a2-clases.svg)
+- [Anexo A.3. Secuencia de registro de un traslado](docs/entrega/anexo-a3-secuencia.svg)
+- [Anexo A.4. Arquitectura](docs/entrega/anexo-a4-arquitectura.svg)
+- [Anexo A.5. Componentes de la API](docs/entrega/anexo-a5-componentes.svg)

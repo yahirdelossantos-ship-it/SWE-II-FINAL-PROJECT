@@ -151,6 +151,7 @@ async function getServiceForChange(repository: ServiceRepository, id: string) {
 	return current;
 }
 
+/** Crea o reutiliza el itinerario y registra el traslado dentro de la misma transacción. */
 export function createService(input: CreateServiceInput, createdById: string) {
 	return withServiceTransaction(async (repository) => {
 		const pickupTime = getWritablePickup(input);
@@ -204,6 +205,7 @@ export function updateService(id: string, input: CreateServiceInput) {
 		const pickupChanged =
 			current.pickupTime.getTime() !== pickupTime.getTime();
 
+		// Conserva la marca si la hora sigue igual. Se borra al volver a la hora original.
 		return repository.update(id, {
 			...serviceFields(input),
 			...fields,

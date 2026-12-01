@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="800" viewBox="0 0 1320 800" role="img" aria-labelledby="titulo descripcion">
+	<title id="titulo">Anexo A.3. Diagrama de secuencia</title>
+	<desc id="descripcion">Registro exitoso de un traslado. La web reenvía la solicitud autenticada, Express valida la entrada, el servicio aplica las reglas y el repositorio guarda el itinerario y el traslado en la misma transacción.</desc>
+	<defs>
+		<marker id="flecha" markerWidth="10" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+			<path d="M0 0L9 4.5L0 9Z" fill="#334155"/>
+		</marker>
+	</defs>
+	<rect width="1320" height="800" fill="#fff"/>
+	<text x="33" y="40" fill="#0f172a" font-family="Arial, sans-serif" font-size="25" text-anchor="start" font-weight="bold">Registro de un traslado</text>
+	<polyline points="116,122 116,741" fill="none" stroke="#64748b" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+	<rect x="33" y="67" width="166" height="55" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.6"/>
+	<text x="116" y="91" fill="#0f172a" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold">Navegador</text>
+	<text x="116" y="110" fill="#475569" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">Personal de operaciones</text>
+	<polyline points="331,122 331,741" fill="none" stroke="#64748b" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+	<rect x="248" y="67" width="166" height="55" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.6"/>
+	<text x="331" y="91" fill="#0f172a" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold">Next.js</text>
+	<text x="331" y="110" fill="#475569" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">Proxy de sesión</text>
+	<polyline points="545,122 545,741" fill="none" stroke="#64748b" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+	<rect x="462" y="67" width="166" height="55" rx="6" fill="#eff6ff" stroke="#334155" stroke-width="1.6"/>
+	<text x="545" y="91" fill="#0f172a" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold">Express</text>
+	<text x="545" y="110" fill="#475569" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">Ruta HTTP</text>
+	<polyline points="760,122 760,741" fill="none" stroke="#64748b" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+	<rect x="677" y="67" width="166" height="55" rx="6" fill="#eff6ff" stroke="#334155" stroke-width="1.6"/>
+	<text x="760" y="91" fill="#0f172a" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold">Servicio</text>
+	<text x="760" y="110" fill="#475569" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">Reglas del traslado</text>
+	<polyline points="974,122 974,741" fill="none" stroke="#64748b" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+	<rect x="891" y="67" width="166" height="55" rx="6" fill="#eff6ff" stroke="#334155" stroke-width="1.6"/>
+	<text x="974" y="91" fill="#0f172a" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold">Repositorio</text>
+	<text x="974" y="110" fill="#475569" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">Prisma</text>
+	<polyline points="1190,122 1190,741" fill="none" stroke="#64748b" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+	<rect x="1107" y="67" width="166" height="55" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.6"/>
+	<text x="1190" y="91" fill="#0f172a" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold">PostgreSQL</text>
+	<text x="1190" y="110" fill="#475569" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">Persistencia</text>
+	<rect x="669" y="277" width="625" height="256" rx="4" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4"/>
+	<rect x="669" y="277" width="121" height="23" rx="0" fill="#f8fafc" stroke="#64748b" stroke-width="1.6"/>
+	<text x="682" y="293" fill="#334155" font-family="Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold">Transacción</text>
+	<polyline points="116,160 331,160" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)"/>
+	<text x="223.5" y="151" fill="#0f172a" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">POST /api/backend/services</text>
+	<polyline points="331,201 545,201" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)"/>
+	<text x="438.0" y="192" fill="#0f172a" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">POST /api/v2/services + JWT</text>
+	<polyline points="545,244 760,244" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)"/>
+	<text x="652.5" y="235" fill="#0f172a" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Crear traslado con el empleado</text>
+	<polyline points="760,322 974,322" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)"/>
+	<text x="867.0" y="313" fill="#0f172a" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Abrir transacción</text>
+	<polyline points="974,359 1190,359" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)"/>
+	<text x="1082.0" y="350" fill="#0f172a" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Iniciar transacción</text>
+	<polyline points="974,398 1190,398" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)"/>
+	<text x="1082.0" y="389" fill="#0f172a" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Consultar código y referencias</text>
+	<polyline points="974,436 1190,436" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)"/>
+	<text x="1082.0" y="427" fill="#0f172a" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Crear o reutilizar itinerario</text>
+	<polyline points="974,475 1190,475" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)"/>
+	<text x="1082.0" y="466" fill="#0f172a" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Insertar traslado</text>
+	<polyline points="974,514 1190,514" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)"/>
+	<text x="1082.0" y="505" fill="#0f172a" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Confirmar transacción</text>
+	<polyline points="1190,563 974,563" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)" stroke-dasharray="6 5"/>
+	<text x="1082.0" y="554" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Resultado confirmado</text>
+	<polyline points="974,602 760,602" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)" stroke-dasharray="6 5"/>
+	<text x="867.0" y="593" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Traslado registrado</text>
+	<polyline points="760,641 545,641" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)" stroke-dasharray="6 5"/>
+	<text x="652.5" y="632" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Traslado registrado</text>
+	<polyline points="545,680 331,680" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)" stroke-dasharray="6 5"/>
+	<text x="438.0" y="671" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">HTTP 201 + traslado</text>
+	<polyline points="331,719 116,719" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flecha)" stroke-dasharray="6 5"/>
+	<text x="223.5" y="710" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">HTTP 201 + traslado</text>
+	<polyline points="33,751 1294,751" fill="none" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+	<text x="33" y="776" fill="#475569" font-family="Arial, sans-serif" font-size="14" text-anchor="start">Express valida la sesión y el formulario. El servicio comprueba la fecha operativa y las reglas de negocio.</text>
+</svg>

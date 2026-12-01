@@ -28,6 +28,7 @@ export function selectPuntaCanaAirportPlaceId(matches: AirportPlace[]) {
 	return matches[0].id;
 }
 
+/** Asigna PUJ al extremo aeroportuario de Sacbé y conserva el otro extremo. */
 export function normalizeImportedServiceAirport<
 	T extends ImportedServiceLocations,
 >(input: T, pujAirportPlaceId: string): T {

@@ -31,6 +31,7 @@ export function servicePlaceRequiresAirport(
 	);
 }
 
+/** Exige una referencia al catálogo en el extremo aeroportuario. Los demás lugares admiten texto libre. */
 export async function resolveServicePlace({
 	serviceType,
 	field,

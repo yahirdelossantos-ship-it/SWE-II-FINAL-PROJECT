@@ -4,6 +4,7 @@ export const OPERATIONAL_TIME_ZONE = "America/Santo_Domingo";
 const OPERATIONAL_UTC_OFFSET = "-04:00";
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 
+/** Representa el día del itinerario a medianoche UTC para conservar su fecha calendario. */
 export function operationalDateToStorage(date: string): Date {
 	if (!DATE_PATTERN.test(date)) {
 		throw badRequest("INVALID_DATE", "Date must use YYYY-MM-DD format");
@@ -44,6 +45,7 @@ export function operationalDayExclusiveEnd(date: string): Date {
 	return operationalDayStart(nextDate.toISOString().slice(0, 10));
 }
 
+/** Permite cambios desde ayer, según la fecha operativa de Santo Domingo. */
 export function assertOperationalDateWritable(date: string, now = new Date()) {
 	const target = operationalDateToStorage(date);
 	const today = operationalDateToStorage(operationalDateForInstant(now));

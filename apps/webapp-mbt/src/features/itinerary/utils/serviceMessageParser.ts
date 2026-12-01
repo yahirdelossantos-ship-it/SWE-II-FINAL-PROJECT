@@ -62,16 +62,13 @@ export function normalizeServiceTime(value: string): string | null {
 	return `${String(hour).padStart(2, "0")}:${String(minute).padStart(2, "0")}`;
 }
 
-/**
- * Uses a 'cue' approach to determine which attribute we
- * are actually looking for.
- */
+/** Extrae datos de un mensaje pegado a partir de etiquetas como «Fecha» y «Pax». */
 export class MessageParser {
 	private msg: string[] = [];
 	private parsingWarnings: string[] = [];
 	private vehicleNames: string[] = [];
 
-	// all common vehicle cues, analysed with 2k+ services
+	// Palabras de respaldo cuando el mensaje no coincide con un vehículo del catálogo.
 	private vehicleCues = [
 		"k5",
 		"h-1",
@@ -123,8 +120,7 @@ export class MessageParser {
 		const pax = this.getValue(["pax"], true) ?? "";
 		service.passengers = Number(pax) ? Number(pax) : 0;
 
-		// Only external Sacbé codes are accepted from the pasted message. When a
-		// code is absent, the API generates one from the manually selected ally.
+		// Extrae códigos de Sacbé. Si el campo queda vacío, la API genera el código a partir del aliado seleccionado.
 		service.code = this.getCode();
 
 		this.parsingWarnings = this.validateParsedService(service);
@@ -135,8 +131,6 @@ export class MessageParser {
 	private validateParsedService(service: ParsedService): string[] {
 		const warnings: string[] = [];
 
-		// if needed, harder warnings per-value can be added with specific regexp.
-		// That is not exactly needed right now so we will just keep it simple.
 		const required = {
 			date: service.date,
 			serviceType: service.serviceType,
@@ -178,11 +172,7 @@ export class MessageParser {
 		return code?.toUpperCase() ?? "";
 	}
 
-	/**
-	 * This instead of regex for this use case. Looks for a line
-	 * in a line-split string that matches any cue from an array of cues.
-	 * Supports substracting the cue from the line.
-	 **/
+	/** Busca la primera línea que contiene una etiqueta. Con cut, devuelve la línea sin la etiqueta. */
 	private getValue(cues: string[], cut = false): string | undefined {
 		for (const line of this.msg) {
 			for (const cue of cues) {

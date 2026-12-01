@@ -27,7 +27,7 @@ app.use(
 	}),
 );
 
-// Logging middleware
+// Registra las solicitudes HTTP y sus códigos de respuesta.
 app.use(morgan("combined"));
 
 const corsOrigins = env.CORS_ORIGINS.split(",").map((origin) => origin.trim());
