@@ -27,6 +27,8 @@ Usa `pnpm demo:sacbe` para generar `sacbe-demo.xlsx` en la raíz. Cárgalo desde
 
 ## Documentación
 
+- [Manual de usuario](docs/entrega/manual-de-usuario.md)
+- [Referencias](docs/entrega/referencias.md)
 - [Reglas de operación](docs/MBT.md)
 - [Anexo A.1. Casos de uso](docs/entrega/anexo-a1-casos-de-uso.svg)
 - [Anexo A.2. Clases](docs/entrega/anexo-a2-clases.svg)
